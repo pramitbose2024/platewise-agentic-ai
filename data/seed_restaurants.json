@@ -1,0 +1,311 @@
+{
+  "restaurants": [
+    {
+      "id": "r1",
+      "name": "Arsalan",
+      "city": "Kolkata",
+      "cuisine": "Mughlai",
+      "rating": 4.5,
+      "address": "Park Street, Kolkata",
+      "menu": [
+        {"id": "m1", "name": "Chicken Biryani", "price": 280, "category": "Biryani"},
+        {"id": "m2", "name": "Mutton Biryani", "price": 350, "category": "Biryani"},
+        {"id": "m3", "name": "Chicken Rezala", "price": 320, "category": "Main Course"},
+        {"id": "m4", "name": "Galouti Kebab", "price": 220, "category": "Starter"}
+      ],
+      "reviews": [
+        {"id": "rv1", "text": "Best biryani in Kolkata, the meat is so tender and flavorful.", "rating": 5},
+        {"id": "rv2", "text": "Good taste but portion size has shrunk recently.", "rating": 3.5},
+        {"id": "rv3", "text": "Delivery was fast and packaging kept the biryani hot.", "rating": 4.5},
+        {"id": "rv4", "text": "Rezala was too oily for my taste, biryani was decent.", "rating": 3},
+        {"id": "rv5", "text": "Consistent quality every time I order, never disappoints.", "rating": 4.5},
+        {"id": "rv6", "text": "Kebabs were dry today, usually much better.", "rating": 3}
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Aminia",
+      "city": "Kolkata",
+      "cuisine": "Mughlai",
+      "rating": 4.2,
+      "address": "Dharmatala, Kolkata",
+      "menu": [
+        {"id": "m5", "name": "Chicken Biryani", "price": 260, "category": "Biryani"},
+        {"id": "m6", "name": "Chaap", "price": 180, "category": "Starter"},
+        {"id": "m7", "name": "Mutton Rezala", "price": 340, "category": "Main Course"}
+      ],
+      "reviews": [
+        {"id": "rv7", "text": "Old school taste, biryani masala is on point.", "rating": 4.5},
+        {"id": "rv8", "text": "Chaap was excellent, crispy outside and juicy inside.", "rating": 5},
+        {"id": "rv9", "text": "Service is slow during weekends, food is good though.", "rating": 3.5},
+        {"id": "rv10", "text": "Not as good as it used to be, quality has dropped.", "rating": 2.5},
+        {"id": "rv11", "text": "Great value for money, generous portions.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Oudh 1590",
+      "city": "Kolkata",
+      "cuisine": "Awadhi",
+      "rating": 4.6,
+      "address": "Sarat Bose Road, Kolkata",
+      "menu": [
+        {"id": "m8", "name": "Lucknowi Biryani", "price": 420, "category": "Biryani"},
+        {"id": "m9", "name": "Galouti Kebab", "price": 350, "category": "Starter"},
+        {"id": "m10", "name": "Sheermal", "price": 90, "category": "Bread"}
+      ],
+      "reviews": [
+        {"id": "rv12", "text": "Premium quality biryani, worth every rupee.", "rating": 5},
+        {"id": "rv13", "text": "Galouti kebab melts in your mouth, absolutely amazing.", "rating": 5},
+        {"id": "rv14", "text": "A bit expensive but the taste justifies the price.", "rating": 4},
+        {"id": "rv15", "text": "Best fine dining Mughlai experience in the city.", "rating": 4.5},
+        {"id": "rv16", "text": "Delivery took longer than expected but food was hot.", "rating": 3.5}
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "Domino's Pizza",
+      "city": "Kolkata",
+      "cuisine": "Italian",
+      "rating": 4.0,
+      "address": "Salt Lake, Kolkata",
+      "menu": [
+        {"id": "m11", "name": "Margherita Pizza", "price": 199, "category": "Pizza"},
+        {"id": "m12", "name": "Farmhouse Pizza", "price": 349, "category": "Pizza"},
+        {"id": "m13", "name": "Garlic Bread", "price": 129, "category": "Sides"}
+      ],
+      "reviews": [
+        {"id": "rv17", "text": "Consistent taste, always reliable for a quick order.", "rating": 4},
+        {"id": "rv18", "text": "Delivery is always fast, pizza arrives hot.", "rating": 4.5},
+        {"id": "rv19", "text": "Nothing special but gets the job done.", "rating": 3.5},
+        {"id": "rv20", "text": "Cheese quality has improved lately, good pizza.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r5",
+      "name": "Bhojohori Manna",
+      "city": "Kolkata",
+      "cuisine": "Bengali",
+      "rating": 4.3,
+      "address": "Hindustan Park, Kolkata",
+      "menu": [
+        {"id": "m14", "name": "Kosha Mangsho", "price": 280, "category": "Main Course"},
+        {"id": "m15", "name": "Fish Curry Thali", "price": 250, "category": "Thali"},
+        {"id": "m16", "name": "Mishti Doi", "price": 60, "category": "Dessert"}
+      ],
+      "reviews": [
+        {"id": "rv21", "text": "Authentic Bengali home-style cooking, love it.", "rating": 4.5},
+        {"id": "rv22", "text": "Kosha mangsho tastes just like homemade food.", "rating": 5},
+        {"id": "rv23", "text": "Fish curry was fresh and perfectly spiced.", "rating": 4.5},
+        {"id": "rv24", "text": "Portions are a bit small for the price.", "rating": 3},
+        {"id": "rv25", "text": "Mishti doi is the perfect way to end the meal.", "rating": 4.5}
+      ]
+    },
+    {
+      "id": "r6",
+      "name": "Big Bob's Burger",
+      "city": "Kolkata",
+      "cuisine": "American",
+      "rating": 3.9,
+      "address": "Ballygunge, Kolkata",
+      "menu": [
+        {"id": "m17", "name": "Classic Cheese Burger", "price": 220, "category": "Burger"},
+        {"id": "m18", "name": "Loaded Fries", "price": 150, "category": "Sides"}
+      ],
+      "reviews": [
+        {"id": "rv26", "text": "Decent burger for the price, patty could be juicier.", "rating": 3.5},
+        {"id": "rv27", "text": "Fries were cold on arrival, disappointing.", "rating": 2.5},
+        {"id": "rv28", "text": "Good taste but nothing extraordinary.", "rating": 3.5},
+        {"id": "rv29", "text": "Best budget burger option in the area.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r7",
+      "name": "Karim's",
+      "city": "Delhi",
+      "cuisine": "Mughlai",
+      "rating": 4.4,
+      "address": "Jama Masjid, Delhi",
+      "menu": [
+        {"id": "m19", "name": "Mutton Korma", "price": 380, "category": "Main Course"},
+        {"id": "m20", "name": "Chicken Jahangiri", "price": 340, "category": "Main Course"},
+        {"id": "m21", "name": "Seekh Kebab", "price": 240, "category": "Starter"}
+      ],
+      "reviews": [
+        {"id": "rv30", "text": "Legendary place, mutton korma is a must try.", "rating": 5},
+        {"id": "rv31", "text": "Historic taste passed down generations, incredible.", "rating": 4.5},
+        {"id": "rv32", "text": "A bit pricey for delivery but worth it.", "rating": 4},
+        {"id": "rv33", "text": "Seekh kebabs were perfectly spiced and juicy.", "rating": 4.5},
+        {"id": "rv34", "text": "Crowded reviews but delivery experience was smooth.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r8",
+      "name": "Punjabi By Nature",
+      "city": "Delhi",
+      "cuisine": "North Indian",
+      "rating": 4.1,
+      "address": "Connaught Place, Delhi",
+      "menu": [
+        {"id": "m22", "name": "Butter Chicken", "price": 320, "category": "Main Course"},
+        {"id": "m23", "name": "Dal Makhani", "price": 220, "category": "Main Course"},
+        {"id": "m24", "name": "Tandoori Roti", "price": 40, "category": "Bread"}
+      ],
+      "reviews": [
+        {"id": "rv35", "text": "Butter chicken is rich and creamy, absolutely delicious.", "rating": 4.5},
+        {"id": "rv36", "text": "Dal makhani has great smoky flavor.", "rating": 4},
+        {"id": "rv37", "text": "Good food but delivery was delayed by 20 minutes.", "rating": 3.5},
+        {"id": "rv38", "text": "Solid North Indian comfort food, will order again.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r9",
+      "name": "Cheelizza",
+      "city": "Delhi",
+      "cuisine": "Fusion",
+      "rating": 4.0,
+      "address": "Hauz Khas, Delhi",
+      "menu": [
+        {"id": "m25", "name": "Cheese Chilli Pizza", "price": 240, "category": "Pizza"},
+        {"id": "m26", "name": "Momo Pizza", "price": 260, "category": "Pizza"}
+      ],
+      "reviews": [
+        {"id": "rv39", "text": "Unique fusion concept, momo pizza is surprisingly good.", "rating": 4},
+        {"id": "rv40", "text": "Cheese chilli pizza has a nice kick to it.", "rating": 4.5},
+        {"id": "rv41", "text": "Interesting flavors but a bit too experimental for me.", "rating": 3}
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Biryani Blues",
+      "city": "Delhi",
+      "cuisine": "Hyderabadi",
+      "rating": 4.2,
+      "address": "Saket, Delhi",
+      "menu": [
+        {"id": "m27", "name": "Hyderabadi Chicken Biryani", "price": 260, "category": "Biryani"},
+        {"id": "m28", "name": "Hyderabadi Mutton Biryani", "price": 340, "category": "Biryani"},
+        {"id": "m29", "name": "Double Ka Meetha", "price": 110, "category": "Dessert"}
+      ],
+      "reviews": [
+        {"id": "rv42", "text": "Authentic Hyderabadi dum style, rice is perfectly cooked.", "rating": 4.5},
+        {"id": "rv43", "text": "Spice level is just right, not overpowering.", "rating": 4},
+        {"id": "rv44", "text": "Mutton was a bit tough this time.", "rating": 3},
+        {"id": "rv45", "text": "Double ka meetha is a great dessert addition.", "rating": 4.5},
+        {"id": "rv46", "text": "Reliable quality, ordered multiple times.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "The Burger Club",
+      "city": "Delhi",
+      "cuisine": "American",
+      "rating": 3.8,
+      "address": "Lajpat Nagar, Delhi",
+      "menu": [
+        {"id": "m30", "name": "BBQ Bacon Burger", "price": 280, "category": "Burger"},
+        {"id": "m31", "name": "Onion Rings", "price": 130, "category": "Sides"}
+      ],
+      "reviews": [
+        {"id": "rv47", "text": "BBQ sauce was tangy and delicious.", "rating": 4},
+        {"id": "rv48", "text": "Bun was a bit soggy, patty was good though.", "rating": 3},
+        {"id": "rv49", "text": "Onion rings were crispy and well seasoned.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "Truffles",
+      "city": "Bangalore",
+      "cuisine": "American",
+      "rating": 4.5,
+      "address": "Koramangala, Bangalore",
+      "menu": [
+        {"id": "m32", "name": "Grilled Chicken Burger", "price": 260, "category": "Burger"},
+        {"id": "m33", "name": "Chicken Lasagne", "price": 380, "category": "Main Course"},
+        {"id": "m34", "name": "Iced Tea", "price": 120, "category": "Beverage"}
+      ],
+      "reviews": [
+        {"id": "rv50", "text": "Grilled chicken burger is juicy and flavorful, best in the area.", "rating": 5},
+        {"id": "rv51", "text": "Lasagne is rich and cheesy, generous portion.", "rating": 4.5},
+        {"id": "rv52", "text": "Slightly pricey but quality justifies it.", "rating": 4},
+        {"id": "rv53", "text": "Consistently good food and quick delivery.", "rating": 4.5},
+        {"id": "rv54", "text": "Iced tea was refreshing, nice combo with the burger.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "Meghana Foods",
+      "city": "Bangalore",
+      "cuisine": "Andhra",
+      "rating": 4.4,
+      "address": "Indiranagar, Bangalore",
+      "menu": [
+        {"id": "m35", "name": "Andhra Chicken Biryani", "price": 240, "category": "Biryani"},
+        {"id": "m36", "name": "Boneless Chicken Biryani", "price": 280, "category": "Biryani"},
+        {"id": "m37", "name": "Chicken 65", "price": 200, "category": "Starter"}
+      ],
+      "reviews": [
+        {"id": "rv55", "text": "Spicy Andhra style biryani, exactly how it should taste.", "rating": 4.5},
+        {"id": "rv56", "text": "Chicken 65 is crispy and packed with flavor.", "rating": 5},
+        {"id": "rv57", "text": "Very spicy, order with caution if you can't handle heat.", "rating": 4},
+        {"id": "rv58", "text": "Boneless biryani makes it so much easier to eat.", "rating": 4.5},
+        {"id": "rv59", "text": "Long wait times during peak hours.", "rating": 3}
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Empire Restaurant",
+      "city": "Bangalore",
+      "cuisine": "Mughlai",
+      "rating": 4.1,
+      "address": "MG Road, Bangalore",
+      "menu": [
+        {"id": "m38", "name": "Chicken Biryani", "price": 230, "category": "Biryani"},
+        {"id": "m39", "name": "Mushroom Masala", "price": 210, "category": "Main Course"},
+        {"id": "m40", "name": "Butter Naan", "price": 45, "category": "Bread"}
+      ],
+      "reviews": [
+        {"id": "rv60", "text": "Great late night option, always open and reliable.", "rating": 4},
+        {"id": "rv61", "text": "Biryani is decent, nothing extraordinary but satisfying.", "rating": 3.5},
+        {"id": "rv62", "text": "Mushroom masala was a pleasant surprise, very flavorful.", "rating": 4.5},
+        {"id": "rv63", "text": "Good for a quick affordable meal.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Pizza Republic",
+      "city": "Bangalore",
+      "cuisine": "Italian",
+      "rating": 3.9,
+      "address": "HSR Layout, Bangalore",
+      "menu": [
+        {"id": "m41", "name": "Pepperoni Pizza", "price": 320, "category": "Pizza"},
+        {"id": "m42", "name": "Pasta Alfredo", "price": 260, "category": "Pasta"}
+      ],
+      "reviews": [
+        {"id": "rv64", "text": "Pepperoni pizza has good cheese to topping ratio.", "rating": 4},
+        {"id": "rv65", "text": "Pasta was a bit bland, needed more seasoning.", "rating": 3},
+        {"id": "rv66", "text": "Decent pizza place for the neighborhood.", "rating": 3.5},
+        {"id": "rv67", "text": "Delivery packaging keeps the pizza crispy.", "rating": 4}
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "Nagarjuna Residency",
+      "city": "Bangalore",
+      "cuisine": "Andhra",
+      "rating": 4.3,
+      "address": "Residency Road, Bangalore",
+      "menu": [
+        {"id": "m43", "name": "Mutton Biryani", "price": 300, "category": "Biryani"},
+        {"id": "m44", "name": "Gongura Mutton", "price": 340, "category": "Main Course"}
+      ],
+      "reviews": [
+        {"id": "rv68", "text": "Gongura mutton is tangy and unique, must try.", "rating": 4.5},
+        {"id": "rv69", "text": "Mutton biryani has strong authentic flavors.", "rating": 4.5},
+        {"id": "rv70", "text": "Spice level is intense, not for beginners.", "rating": 4},
+        {"id": "rv71", "text": "Consistently excellent, my go-to for Andhra food.", "rating": 4.5}
+      ]
+    }
+  ]
+}
