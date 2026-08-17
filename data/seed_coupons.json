@@ -1,0 +1,157 @@
+{
+  "coupons": [
+    {
+      "id": "c1",
+      "restaurant_id": null,
+      "city": "Kolkata",
+      "discount_percent": 20,
+      "cashback_amount": 0,
+      "min_order_value": 200,
+      "expiry_date": "12-31-2026"
+    },
+    {
+      "id": "c2",
+      "restaurant_id": "r1",
+      "city": "Kolkata",
+      "discount_percent": 15,
+      "cashback_amount": 0,
+      "min_order_value": 300,
+      "expiry_date": "09-30-2026"
+    },
+    {
+      "id": "c3",
+      "restaurant_id": "r3",
+      "city": "Kolkata",
+      "discount_percent": 0,
+      "cashback_amount": 75,
+      "min_order_value": 500,
+      "expiry_date": "08-15-2026"
+    },
+    {
+      "id": "c4",
+      "restaurant_id": null,
+      "city": "Kolkata",
+      "discount_percent": 0,
+      "cashback_amount": 40,
+      "min_order_value": 250,
+      "expiry_date": "10-31-2026"
+    },
+    {
+      "id": "c5",
+      "restaurant_id": "r4",
+      "city": "Kolkata",
+      "discount_percent": 25,
+      "cashback_amount": 0,
+      "min_order_value": 199,
+      "expiry_date": "08-31-2026"
+    },
+    {
+      "id": "c6",
+      "restaurant_id": "r5",
+      "city": "Kolkata",
+      "discount_percent": 10,
+      "cashback_amount": 0,
+      "min_order_value": 200,
+      "expiry_date": "11-30-2026"
+    },
+    {
+      "id": "c7",
+      "restaurant_id": null,
+      "city": "Delhi",
+      "discount_percent": 15,
+      "cashback_amount": 0,
+      "min_order_value": 250,
+      "expiry_date": "12-31-2026"
+    },
+    {
+      "id": "c8",
+      "restaurant_id": "r7",
+      "city": "Delhi",
+      "discount_percent": 0,
+      "cashback_amount": 100,
+      "min_order_value": 600,
+      "expiry_date": "09-15-2026"
+    },
+    {
+      "id": "c9",
+      "restaurant_id": "r8",
+      "city": "Delhi",
+      "discount_percent": 20,
+      "cashback_amount": 0,
+      "min_order_value": 300,
+      "expiry_date": "10-15-2026"
+    },
+    {
+      "id": "c10",
+      "restaurant_id": null,
+      "city": "Delhi",
+      "discount_percent": 0,
+      "cashback_amount": 50,
+      "min_order_value": 300,
+      "expiry_date": "08-20-2026"
+    },
+    {
+      "id": "c11",
+      "restaurant_id": "r10",
+      "city": "Delhi",
+      "discount_percent": 12,
+      "cashback_amount": 0,
+      "min_order_value": 250,
+      "expiry_date": "11-01-2026"
+    },
+    {
+      "id": "c12",
+      "restaurant_id": null,
+      "city": "Bangalore",
+      "discount_percent": 18,
+      "cashback_amount": 0,
+      "min_order_value": 200,
+      "expiry_date": "12-31-2026"
+    },
+    {
+      "id": "c13",
+      "restaurant_id": "r12",
+      "city": "Bangalore",
+      "discount_percent": 0,
+      "cashback_amount": 60,
+      "min_order_value": 400,
+      "expiry_date": "09-30-2026"
+    },
+    {
+      "id": "c14",
+      "restaurant_id": "r13",
+      "city": "Bangalore",
+      "discount_percent": 15,
+      "cashback_amount": 0,
+      "min_order_value": 250,
+      "expiry_date": "10-20-2026"
+    },
+    {
+      "id": "c15",
+      "restaurant_id": null,
+      "city": "Bangalore",
+      "discount_percent": 0,
+      "cashback_amount": 45,
+      "min_order_value": 300,
+      "expiry_date": "08-25-2026"
+    },
+    {
+      "id": "c16",
+      "restaurant_id": "r16",
+      "city": "Bangalore",
+      "discount_percent": 10,
+      "cashback_amount": 0,
+      "min_order_value": 250,
+      "expiry_date": "11-15-2026"
+    },
+    {
+      "id": "c17",
+      "restaurant_id": "r2",
+      "city": "Kolkata",
+      "discount_percent": 0,
+      "cashback_amount": 0,
+      "min_order_value": 999999,
+      "expiry_date": "01-01-2025"
+    }
+  ]
+}
